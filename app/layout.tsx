@@ -35,12 +35,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="gh-pages-redirect" strategy="beforeInteractive">
           {`
             if (window.location.hostname === 'nanjakorewa.github.io') {
-              window.location.replace('${CANONICAL_ORIGIN}' + window.location.pathname + window.location.search + window.location.hash);
+              window.location.replace('${CANONICAL_ORIGIN}/');
             }
           `}
         </Script>
         <noscript>
-          <meta httpEquiv="refresh" content={`0;url=${CANONICAL_ORIGIN}/MyPortfolio/`} />
+          <meta httpEquiv="refresh" content={`0;url=${CANONICAL_ORIGIN}/`} />
         </noscript>
       </head>
       <body className={`${inter.className} min-h-screen relative overflow-x-hidden`}>
